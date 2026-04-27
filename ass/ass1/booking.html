@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Booking</title>
+    </head>
+    <body>
+
+        <header>
+            <!-- i used length and width because we are not allowed to use CSS file formats -->
+            <figure><img src="images/Palestine_Travel_Company.jpg"
+                    alt="Palestine Travel Company"
+                    title="Palestine Travel Company logo" width="230"
+                    height="130">
+            </figure>
+
+            <nav>
+                <a href="index.html"><strong>Home</strong></a>
+                <a href="destinations.html"><strong>Destinations</strong></a>
+                <a href="tour-packages.html"><strong>Tour Packages</strong></a>
+                <a href="booking.html"><strong>Booking</strong></a>
+                <a href="about.html"><strong>About Us</strong></a>
+                <a href="gallery.html"><strong>Gallery</strong></a>
+                <a href="faq.htm"><strong>FAQ</strong></a>
+            </nav>
+
+        </header>
+        <hr>
+
+        <main>
+
+            <section>
+                <h2>Welcome to the booking and contact page for Palestine
+                    Tourism and Travel</h2>
+                <p>
+                    We are happy to help you plan your
+                    next trip to discover the
+                    beauty of Palestinian cities and surrounding areas and meet
+                    your needs. <br>Please fill out the form below with the
+                    required information
+                    to book your trip or to request a customized tour
+                    program.<br>Our team will contact you soon to confirm your
+                    booking details and provide any further assistance.
+                </p>
+            </section>
+
+            <hr>
+
+            <section>
+                <fieldset>
+
+                    <legend><h3>Personal Information</h3></legend>
+
+                    <label for="name">Name: </label>
+                    <input type="text" name="name" id="name"> <br> <br>
+
+                    <label for="email">Email: </label>
+                    <input type="email" name="email" id="email"> <br> <br>
+
+                    <label for="Phone">Phone: </label>
+                    <input type="tel" name="Phone" id="Phone"> <br> <br>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend><h3>Travel Information</h3></legend>
+
+                    <label for="startdate">Start Date: </label>
+                    <input type="date" name="start date" id="startdate">
+                    <br> <br>
+
+                    <label for="enddate">End Date: </label>
+                    <input type="date" name="end date" id="enddate"> <br><br>
+
+                    <label for="destinations"> Select Destination: </label>
+                    <select id="destinations" name="destinations">
+                        <option selected> Choose a City </option>
+                        <option value="Jerusalem">Jerusalem</option>
+                        <option value="Hebron">Hebron</option>
+                        <option value="Ramallah">Ramallah</option>
+                        <option value="Bethlehem">Bethlehem</option>
+                        <option value="Jericho">Jericho</option>
+                        <option value="Jaffa">Jaffa</option>
+                        <option value="Acre">Acre</option>
+                        <option value="Haifa">Haifa</option>
+                        <option value="Gaza">Gaza</option>
+                        <option value="Nazareth">Nazareth</option>
+                        <option value="Nablus">Nablus</option>
+                        <option value="Tulkarm">Tulkarm</option>
+                        <option value="Jenin">Jenin</option>
+                    </select> <br><br>
+
+                    <label for="numtravelers">Number of Travelers: </label>
+                    <select id="numtravelers" name="numtravelers">
+                        <option selected value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3-5">3-5</option>
+                        <option value="5-10">5-10</option>
+                        <option value="10-20">10-20</option>
+                        <option value="20-more">20 or more </option>
+                    </select> <br>
+
+                    <h4>Tour Type: </h4>
+                    <input type="radio" name="tour type" value="group tour"
+                        id="group">
+                    <label for="group">Group Tour</label><br>
+
+                    <input type="radio" name="tour type" value="private tour"
+                        id="Private">
+                    <label for="Private">Private Tour</label><br>
+
+                    <input type="radio" name="tour type" value="custom tour"
+                        id="custom" checked>
+                    <label for="custom">Custom tour</label><br>
+
+                    <h4>Additional Services: </h4>
+                    <input type="checkbox" name="services" value="hotel booking"
+                        id="hotel" checked>
+                    <label for="hotel">Hotel Booking</label><br>
+
+                    <input type="checkbox" name="services" value="tour guide"
+                        id="your">
+                    <label for="your">Tour Guide</label><br>
+
+                    <input type="checkbox" name="services"
+                        value="transportation" id="transportation">
+                    <label for="transportation">Transportation</label><br>
+
+                    <input type="checkbox" name="services" value="meals"
+                        id="meals">
+                    <label for="meals">Meals</label><br>
+
+                    <br>
+                    <label for="requests"><strong>Special Requests or
+                            Comments:</strong>
+                    </label><br><br>
+                    <textarea name="requests" id="requests" rows="7" cols="60"
+                        placeholder="Write your special requests or comments "></textarea><br><br>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend><h3>Submit Request</h3></legend>
+
+                    <input type="submit" value="Submit Form">
+                    <input type="reset" value="Reset Form">
+                </fieldset>
+            </section>
+
+        </main>
+
+        <hr>
+
+        <footer>
+            <h2>Contact us information: </h2>
+            <p>
+                Phone number: <strong> +972 595 365 218</strong> . <br>
+                Email: <strong> PTravel321@gemail.com</strong> . <br>
+                Go to: <a href="../../index.html"> <strong>My
+                        Profile</strong></a>
+            </p>
+        </footer>
+
+    </body>
+</html>
